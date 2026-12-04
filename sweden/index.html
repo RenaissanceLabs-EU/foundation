@@ -1,0 +1,642 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Swedish Foundation Models — Proposal · Renaissance Labs</title>
+  <meta name="description" content="A proposal for a Swedish national open foundation model initiative—open-weight models, cleared Swedish datasets, benchmarks, and sovereign compute—inspired by Danish Foundation Models." />
+  <meta name="theme-color" content="#fdfaf3" />
+  <link rel="canonical" href="https://foundation.renaissancelabs.eu/sweden/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Renaissance Labs" />
+  <meta property="og:url" content="https://foundation.renaissancelabs.eu/sweden/" />
+  <meta property="og:title" content="Swedish Foundation Models — A Proposal for Open Swedish AI Infrastructure" />
+  <meta property="og:description" content="Open-weight foundation models, cleared Swedish data commons, public benchmarks, and fossil-free sovereign compute for Sweden." />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="bar">
+    <a class="brand" href="/">
+      <b>Swedish Foundation Models</b>
+      <small>Proposal · foundation.renaissancelabs.eu/sweden</small>
+    </a>
+    <div class="bar-right">
+      <nav class="nav" aria-label="Page sections">
+        <a href="#why"><span data-lang="en">Why Now</span><span data-lang="sv" hidden>Varför nu</span></a>
+        <a href="#pillars"><span data-lang="en">Four Pillars</span><span data-lang="sv" hidden>Fyra pelare</span></a>
+        <a href="#models"><span data-lang="en">Model Tracks</span><span data-lang="sv" hidden>Modellspår</span></a>
+        <a href="#consortium"><span data-lang="en">Ecosystem</span><span data-lang="sv" hidden>Ekosystem</span></a>
+        <a href="#roadmap"><span data-lang="en">Roadmap</span><span data-lang="sv" hidden>Färdplan</span></a>
+        <a href="#nordic"><span data-lang="en">Peers</span><span data-lang="sv" hidden>Omvärld</span></a>
+      </nav>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-set-lang="sv" aria-pressed="false">SV</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div>
+            <div class="proposal-banner">
+              <span class="flag-bar" aria-hidden="true"></span>
+              <span data-lang="en">Open Proposal · Inspired by foundationmodels.dk</span>
+              <span data-lang="sv" hidden>Öppet förslag · Inspirerat av foundationmodels.dk</span>
+            </div>
+
+            <h1 data-lang="en">Open foundation models for Sweden—built as public digital infrastructure.</h1>
+            <h1 data-lang="sv" hidden>Öppna grundmodeller för Sverige — byggda som digital infrastruktur.</h1>
+
+            <p class="lede" data-lang="en">
+              A proposal for <strong>Swedish Foundation Models (SFM)</strong>: a permanent, open consortium uniting Swedish universities, national archives, supercomputing centres, public agencies, and industry to build transparent, sovereign language and multimodal models for Swedish and Sweden’s national minority languages.
+            </p>
+            <p class="lede" data-lang="sv" hidden>
+              Ett förslag till <strong>Swedish Foundation Models (SFM)</strong>: ett långsiktigt, öppet konsortium som samlar svenska universitet, nationalarkiv, superdatorcenter, myndigheter och näringsliv för att utveckla transparenta, suveräna språk- och multimodala modeller för svenska och Sveriges nationella minoritetsspråk.
+            </p>
+
+            <div class="actions">
+              <a class="btn solid" href="#join">
+                <span data-lang="en">Join the Working Group</span>
+                <span data-lang="sv" hidden>Gå med i arbetsgruppen</span>
+              </a>
+              <a class="btn" href="#pillars">
+                <span data-lang="en">Read the Blueprint</span>
+                <span data-lang="sv" hidden>Läs förslaget</span>
+              </a>
+              <a class="btn" href="https://data.renaissancelabs.eu/languages/sv/" target="_blank" rel="noopener">
+                <span data-lang="en">Swedish Data Gaps ↗</span>
+                <span data-lang="sv" hidden>Svenska datagap ↗</span>
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero-card" aria-label="Proposal summary">
+            <div class="hero-card-title" data-lang="en">Proposal Dossier</div>
+            <div class="hero-card-title" data-lang="sv" hidden>Förslagsöversikt</div>
+            <dl class="meta-list">
+              <div class="meta-item">
+                <dt data-lang="en">Status</dt>
+                <dt data-lang="sv" hidden>Status</dt>
+                <dd data-lang="en">Open Draft · Seeking Co-Signers</dd>
+                <dd data-lang="sv" hidden>Öppet utkast · Söker medinitiativtagare</dd>
+              </div>
+              <div class="meta-item">
+                <dt data-lang="en">Reference Model</dt>
+                <dt data-lang="sv" hidden>Förebild</dt>
+                <dd><a href="https://www.foundationmodels.dk/" target="_blank" rel="noopener">Danish Foundation Models (DFM) ↗</a></dd>
+              </div>
+              <div class="meta-item">
+                <dt data-lang="en">License Principle</dt>
+                <dt data-lang="sv" hidden>Licensprincip</dt>
+                <dd data-lang="en">Open Weights (Apache 2.0) &amp; Auditable Data</dd>
+                <dd data-lang="sv" hidden>Öppna vikter (Apache 2.0) &amp; spårbar data</dd>
+              </div>
+              <div class="meta-item">
+                <dt data-lang="en">Drafted by</dt>
+                <dt data-lang="sv" hidden>Initiativskiss</dt>
+                <dd><a href="https://renaissancelabs.eu/" target="_blank" rel="noopener">Renaissance Labs</a></dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+
+        <div class="stats-strip">
+          <div class="stat">
+            <b>100%</b>
+            <span data-lang="en">Open weights, evals &amp; reproducible training recipes</span>
+            <span data-lang="sv" hidden>Öppna vikter, utvärderingar &amp; reproducerbara träningsrecept</span>
+          </div>
+          <div class="stat">
+            <b>1 + 5</b>
+            <span data-lang="en">Swedish plus Sámi, Finnish, Meänkieli, Romani &amp; Yiddish</span>
+            <span data-lang="sv" hidden>Svenska samt samiska, finska, meänkieli, romani &amp; jiddisch</span>
+          </div>
+          <div class="stat">
+            <b>1B–70B</b>
+            <span data-lang="en">Right-sized models for local municipal &amp; enterprise hosting</span>
+            <span data-lang="sv" hidden>Rätt dimensionerade modeller för lokal kommun- &amp; företagsdrift</span>
+          </div>
+          <div class="stat">
+            <b>0 g CO₂</b>
+            <span data-lang="en">Trained on fossil-free Swedish &amp; Nordic HPC infrastructure</span>
+            <span data-lang="sv" hidden>Tränade på fossilfri svensk &amp; nordisk HPC-infrastruktur</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY NOW -->
+    <section id="why" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow"><span class="dot"></span><span data-lang="en">01 · The Case for Sweden</span><span data-lang="sv" hidden>01 · Varför Sverige behöver detta</span></span>
+          <h2 data-lang="en">Sweden pioneered Nordic LLMs. Now it needs permanent open infrastructure.</h2>
+          <h2 data-lang="sv" hidden>Sverige var först med nordiska språkmodeller. Nu behövs permanent öppen infrastruktur.</h2>
+        </div>
+
+        <div class="split">
+          <div class="prose" data-lang="en">
+            <p>
+              With <strong>GPT-SW3</strong>, Sweden proved early that a small European nation could train large generative language models. Yet while Denmark established <strong>Danish Foundation Models (DFM)</strong> as a standing national consortium, Norway launched <strong>NorwAI</strong>, <strong>NorMistral</strong>, and the National Library’s <strong>Mímir</strong> data programme, and Spain and the Netherlands funded <strong>ALIA</strong> and <strong>GPT-NL</strong>, Sweden still lacks a continuous, publicly chartered home for open Swedish foundation models.
+            </p>
+            <p>
+              Without a permanent initiative, public agencies, municipalities, healthcare regions, and Swedish startups face a false choice: send sensitive citizen and industrial data to foreign proprietary APIs, or rely on global open models whose Swedish fluency, legal grounding, and post-training data remain thin and unevenly audited.
+            </p>
+            <p>
+              Sweden already has every ingredient required—world-class universities, <strong>NAISS</strong> and the <strong>Berzelius</strong> supercomputer, fossil-free electricity, digitized national heritage at <strong>Kungliga biblioteket</strong> and <strong>Språkbanken</strong>, and a dense engineering ecosystem. What is missing is the shared institutional chassis to turn one-off research grants into durable public infrastructure.
+            </p>
+          </div>
+
+          <div class="prose" data-lang="sv" hidden>
+            <p>
+              Med <strong>GPT-SW3</strong> visade Sverige tidigt att ett litet europeiskt land kan träna stora generativa språkmodeller. Men medan Danmark har etablerat <strong>Danish Foundation Models (DFM)</strong> som ett permanent nationellt konsortium, Norge satsar på <strong>NorwAI</strong>, <strong>NorMistral</strong> och Nasjonalbibliotekets <strong>Mímir</strong>-program, och Spanien och Nederländerna finansierar <strong>ALIA</strong> och <strong>GPT-NL</strong>, saknar Sverige fortfarande ett långsiktigt, publikt hem för öppna svenska grundmodeller.
+            </p>
+            <p>
+              Utan ett permanent initiativ ställs svenska myndigheter, kommuner, regioner och företag inför ett falskt val: att skicka känslig medborgar- och företagsdata till utländska proprietära API:er, eller att förlita sig på globala öppna modeller vars svenska språkförståelse, juridiska förankring och efterträningsdata är ojämna och svåra att granska.
+            </p>
+            <p>
+              Sverige har redan alla byggstenar — ledande universitet, <strong>NAISS</strong> och superdatorn <strong>Berzelius</strong>, fossilfri el, digitaliserat kulturarv hos <strong>Kungliga biblioteket</strong> och <strong>Språkbanken</strong> samt ett starkt ingenjörsekosystem. Det som saknas är den gemensamma strukturen som gör engångsprojekt till hållbar offentlig infrastruktur.
+            </p>
+          </div>
+
+          <aside class="callout">
+            <h3 data-lang="en">What Denmark got right with DFM</h3>
+            <h3 data-lang="sv" hidden>Vad Danmark gjorde rätt med DFM</h3>
+            <p data-lang="en">
+              Danish Foundation Models treats open models, datasets, and evaluations as a single continuous mission rather than a single model release. By combining Aarhus University, University of Copenhagen, SDU, the Alexandra Institute, and public-sector partners—and publishing openly on Hugging Face—DFM gives Danish society models anyone can inspect, fine-tune, and run locally.
+            </p>
+            <p data-lang="sv" hidden>
+              Danish Foundation Models behandlar öppna modeller, dataset och utvärderingar som ett kontinuerligt uppdrag snarare än en enskild modelllansering. Genom att samla universitet, forskningsinstitut och offentliga aktörer — och publicera allt öppet på Hugging Face — ger DFM hela det danska samhället modeller som alla kan granska, finjustera och köra lokalt.
+            </p>
+            <div class="link-row">
+              <a href="https://www.foundationmodels.dk/" target="_blank" rel="noopener">foundationmodels.dk ↗</a>
+              <a href="https://data.renaissancelabs.eu/languages/sv/" target="_blank" rel="noopener">
+                <span data-lang="en">Inspect Swedish Open Data Gaps ↗</span>
+                <span data-lang="sv" hidden>Se svenska öppna datagap ↗</span>
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOUR PILLARS -->
+    <section id="pillars" class="section alt">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow"><span class="dot"></span><span data-lang="en">02 · The Blueprint</span><span data-lang="sv" hidden>02 · Arkitekturen</span></span>
+          <h2 data-lang="en">Four pillars of Swedish Foundation Models.</h2>
+          <h2 data-lang="sv" hidden>Fyra pelare för Swedish Foundation Models.</h2>
+          <p data-lang="en">Modeled on the best practices of Denmark’s DFM, the Netherlands’ GPT-NL, and Switzerland’s Apertus—adapted specifically to Swedish law, language, and compute.</p>
+          <p data-lang="sv" hidden>Utformade utifrån lärdomar från Danmarks DFM, Nederländernas GPT-NL och Schweiz Apertus — anpassade för svensk lagstiftning, svenskt språk och svensk beräkningskraft.</p>
+        </div>
+
+        <div class="pillars">
+          <article class="card">
+            <span class="card-num">PILLAR 01</span>
+            <h3 data-lang="en">Open, Sovereign Model Families</h3>
+            <h3 data-lang="sv" hidden>Öppna, suveräna modellfamiljer</h3>
+            <p data-lang="en">
+              Continuously updated open-weight models (Apache 2.0) spanning compact on-premise models for municipalities and hospitals, capable reasoning models for administration and enterprise, and native Swedish speech models.
+            </p>
+            <p data-lang="sv" hidden>
+              Kontinuerligt uppdaterade modeller med öppna vikter (Apache 2.0) — från kompakta modeller för lokal drift i kommuner och sjukvård till starka resonemangsmodeller för förvaltning och näringsliv samt svenska talmodeller.
+            </p>
+            <div class="tag-list">
+              <span class="tag blue">Apache 2.0</span>
+              <span class="tag">Base + Instruct + Reasoning</span>
+              <span class="tag">Speech &amp; ASR</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="card-num">PILLAR 02</span>
+            <h3 data-lang="en">Cleared Swedish Data Commons</h3>
+            <h3 data-lang="sv" hidden>Rättssäker svensk dataallmänning</h3>
+            <p data-lang="en">
+              A documented, copyright-respecting training and post-training corpus combining open public-sector records, legal texts, Språkbanken &amp; KB archives, cleared publisher agreements, and native Swedish SFT/DPO datasets—never relying solely on machine-translated English.
+            </p>
+            <p data-lang="sv" hidden>
+              En dokumenterad och upphovsrättssäkrad tränings- och efterträningskorpus som kombinerar offentliga handlingar, rättskällor, Språkbanken, KB:s arkiv, licensierade medieavtal och genuint svenska SFT/DPO-dataset — inte bara översatt engelska.
+            </p>
+            <div class="tag-list">
+              <span class="tag green">EU AI Act Ready</span>
+              <span class="tag">Native SFT &amp; DPO</span>
+              <span class="tag">Minority Languages</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="card-num">PILLAR 03</span>
+            <h3 data-lang="en">Public Swedish Benchmarks</h3>
+            <h3 data-lang="sv" hidden>Öppna svenska riktmärken</h3>
+            <p data-lang="en">
+              An open, contamination-checked evaluation suite and public leaderboard measuring Swedish reasoning, administrative case handling, grammar and register (klarspråk), Swedish law and civics, and safety across all open and proprietary models.
+            </p>
+            <p data-lang="sv" hidden>
+              En öppen och kontamineringskontrollerad utvärderingssvit med publik topplista som mäter svenskt resonemang, ärendehantering, klarspråk och stilnivå, svensk juridik och samhällskunskap samt säkerhet.
+            </p>
+            <div class="tag-list">
+              <span class="tag blue">Open Leaderboard</span>
+              <span class="tag">Klarspråk &amp; Register</span>
+              <span class="tag">Public-Sector Tasks</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="card-num">PILLAR 04</span>
+            <h3 data-lang="en">Green Compute &amp; Deployment Kits</h3>
+            <h3 data-lang="sv" hidden>Grön beräkningskraft &amp; driftsverktyg</h3>
+            <p data-lang="en">
+              Training runs anchored on fossil-free Swedish and Nordic supercomputers (NAISS, Berzelius, LUMI, and EU AI Factories), paired with turnkey self-hosting guides so any Swedish municipality, region, or SME can deploy securely on Swedish soil.
+            </p>
+            <p data-lang="sv" hidden>
+              Träningskörningar på fossilfria svenska och nordiska superdatorer (NAISS, Berzelius, LUMI och EU:s AI Factories), kombinerat med färdiga driftsmallar så att varje kommun, region eller företag kan drifta modellerna säkert i Sverige.
+            </p>
+            <div class="tag-list">
+              <span class="tag green">Fossil-Free HPC</span>
+              <span class="tag">On-Prem Ready</span>
+              <span class="tag">Open Recipes</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODEL TRACKS -->
+    <section id="models" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow"><span class="dot"></span><span data-lang="en">03 · Proposed Model Tracks</span><span data-lang="sv" hidden>03 · Föreslagna modellspår</span></span>
+          <h2 data-lang="en">Practical models sized for real Swedish deployment.</h2>
+          <h2 data-lang="sv" hidden>Praktiska modeller dimensionerade för verklig svensk användning.</h2>
+          <p data-lang="en">Instead of chasing a single headline parameter count, SFM proposes three complementary open tracks designed for how Swedish organizations actually run AI.</p>
+          <p data-lang="sv" hidden>I stället för att jaga ett enda parameterrekord föreslår SFM tre kompletterande öppna spår anpassade efter hur svenska organisationer faktiskt använder AI.</p>
+        </div>
+
+        <div data-tab-group>
+          <div class="tabs" role="tablist" aria-label="Model tracks">
+            <button class="tab-btn" role="tab" aria-selected="true" aria-controls="track-edge">
+              <span data-lang="en">Track A · Compact &amp; Local (3B–9B)</span>
+              <span data-lang="sv" hidden>Spår A · Kompakt &amp; lokalt (3B–9B)</span>
+            </button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="track-workhorse">
+              <span data-lang="en">Track B · Public &amp; Enterprise (24B–70B)</span>
+              <span data-lang="sv" hidden>Spår B · Förvaltning &amp; industri (24B–70B)</span>
+            </button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="track-speech">
+              <span data-lang="en">Track C · Swedish Speech &amp; Voice</span>
+              <span data-lang="sv" hidden>Spår C · Svenskt tal &amp; röst</span>
+            </button>
+          </div>
+
+          <div id="track-edge" class="panel" role="tabpanel">
+            <div class="panel-grid">
+              <div>
+                <h3 data-lang="en">Local-First Swedish Assistants</h3>
+                <h3 data-lang="sv" hidden>Lokala svenska assistenter</h3>
+                <p style="margin-top:10px;color:var(--ink-soft)" data-lang="en">
+                  Designed to run on a single workstation GPU or modest on-premise server inside a municipality, school, or hospital. Ideal for drafting in <em>klarspråk</em>, summarizing case files, anonymization, and offline edge workflows where zero data may leave the building.
+                </p>
+                <p style="margin-top:10px;color:var(--ink-soft)" data-lang="sv" hidden>
+                  Utformade för att köras på en enskild arbetsstation eller lokal server i en kommun, skola eller på ett sjukhus. Perfekta för klarspråksstöd, sammanfattning av akter, avidentifiering och lokala arbetsflöden där ingen data får lämna verksamheten.
+                </p>
+              </div>
+              <div class="spec-list">
+                <div class="spec-row"><span>Scale</span><strong>3B – 9B parameters</strong></div>
+                <div class="spec-row"><span>Hardware target</span><strong>1× consumer / L4 / A10 GPU</strong></div>
+                <div class="spec-row"><span>Primary focus</span><strong>Klarspråk, RAG, redaction</strong></div>
+                <div class="spec-row"><span>License</span><strong>Apache 2.0</strong></div>
+              </div>
+            </div>
+          </div>
+
+          <div id="track-workhorse" class="panel" role="tabpanel" hidden>
+            <div class="panel-grid">
+              <div>
+                <h3 data-lang="en">Sovereign Reasoning &amp; Administration</h3>
+                <h3 data-lang="sv" hidden>Suveränt resonemang &amp; ärendehantering</h3>
+                <p style="margin-top:10px;color:var(--ink-soft)" data-lang="en">
+                  High-capability dense and MoE models continually pretrained and post-trained on native Swedish reasoning, legal/regulatory documents, code, and structured decision workflows. Built for ministries, agencies, financial institutions, and Swedish R&amp;D teams.
+                </p>
+                <p style="margin-top:10px;color:var(--ink-soft)" data-lang="sv" hidden>
+                  Kapabla täta och MoE-modeller tränade och eftertränade på genuint svenskt resonemang, lag- och myndighetstext, kod och strukturerade beslutsflöden. Byggda för myndigheter, regioner, finanssektor och svensk industri.
+                </p>
+              </div>
+              <div class="spec-list">
+                <div class="spec-row"><span>Scale</span><strong>24B – 70B (or active MoE)</strong></div>
+                <div class="spec-row"><span>Hardware target</span><strong>1–4× H100 / sovereign cloud</strong></div>
+                <div class="spec-row"><span>Primary focus</span><strong>Reasoning, law, agents, code</strong></div>
+                <div class="spec-row"><span>License</span><strong>Apache 2.0</strong></div>
+              </div>
+            </div>
+          </div>
+
+          <div id="track-speech" class="panel" role="tabpanel" hidden>
+            <div class="panel-grid">
+              <div>
+                <h3 data-lang="en">Dialect-Aware Swedish ASR &amp; TTS</h3>
+                <h3 data-lang="sv" hidden>Dialektmedveten svensk taligenkänning &amp; talsyntes</h3>
+                <p style="margin-top:10px;color:var(--ink-soft)" data-lang="en">
+                  Building on Sweden’s strong speech heritage (including KBLab’s Whisper work) to deliver fast, low-latency open speech recognition and natural Swedish voice synthesis covering regional dialects, medical terminology, and minority languages.
+                </p>
+                <p style="margin-top:10px;color:var(--ink-soft)" data-lang="sv" hidden>
+                  Bygger vidare på Sveriges starka talteknologi (inklusive KBLabs Whisper-arbete) för att leverera snabb, öppen taligenkänning och naturlig svensk talsyntes som klarar regionala dialekter, vårdspråk och minoritetsspråk.
+                </p>
+              </div>
+              <div class="spec-list">
+                <div class="spec-row"><span>Modalities</span><strong>ASR, TTS, voice-to-voice</strong></div>
+                <div class="spec-row"><span>Coverage</span><strong>Swedish dialects + minority langs</strong></div>
+                <div class="spec-row"><span>Primary focus</span><strong>Healthcare, citizen services</strong></div>
+                <div class="spec-row"><span>License</span><strong>Apache 2.0 / CC-BY</strong></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONSORTIUM / ECOSYSTEM -->
+    <section id="consortium" class="section alt">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow"><span class="dot"></span><span data-lang="en">04 · Proposed Governance &amp; Ecosystem</span><span data-lang="sv" hidden>04 · Föreslagen samverkan &amp; styrning</span></span>
+          <h2 data-lang="en">A coalition built on Sweden’s existing strengths.</h2>
+          <h2 data-lang="sv" hidden>Ett konsortium byggt på Sveriges befintliga styrkor.</h2>
+          <p data-lang="en">Rather than inventing a bureaucracy from scratch, SFM proposes a lean consortium connecting six natural partner groups across Sweden.</p>
+          <p data-lang="sv" hidden>I stället för att bygga en ny byråkrati från noll föreslår SFM ett smidigt konsortium som knyter samman sex naturliga aktörsgrupper i Sverige.</p>
+        </div>
+
+        <div class="eco-grid">
+          <div class="eco-card">
+            <div class="role" data-lang="en">Research &amp; Universities</div>
+            <div class="role" data-lang="sv" hidden>Forskning &amp; universitet</div>
+            <h3>KTH, Uppsala, Lund, Linköping, Chalmers, WASP</h3>
+            <p data-lang="en">Model architecture, training science, multilingual tokenization, safety, and independent benchmarking.</p>
+            <p data-lang="sv" hidden>Modellarkitektur, träningsforskning, flerspråkig tokenisering, säkerhet och oberoende utvärdering.</p>
+          </div>
+
+          <div class="eco-card">
+            <div class="role" data-lang="en">Archives &amp; Language Infrastructure</div>
+            <div class="role" data-lang="sv" hidden>Arkiv &amp; språkinfrastruktur</div>
+            <h3>Kungliga biblioteket (KBLab), Språkbanken, Isof</h3>
+            <p data-lang="en">Curated Swedish text &amp; speech heritage, minority language corpora, and transparent dataset governance.</p>
+            <p data-lang="sv" hidden>Kurerad svensk text- och taldata, korpusar för minoritetsspråk och transparent dataförvaltning.</p>
+          </div>
+
+          <div class="eco-card">
+            <div class="role" data-lang="en">Compute &amp; Applied AI</div>
+            <div class="role" data-lang="sv" hidden>Beräkningskraft &amp; tillämpad AI</div>
+            <h3>NAISS, Berzelius, RISE, AI Sweden</h3>
+            <p data-lang="en">National GPU allocations, distributed training engineering, and links to LUMI &amp; OpenEuroLLM.</p>
+            <p data-lang="sv" hidden>Nationell GPU-kapacitet, distribuerad träning samt koppling till LUMI och OpenEuroLLM.</p>
+          </div>
+
+          <div class="eco-card">
+            <div class="role" data-lang="en">Public Sector</div>
+            <div class="role" data-lang="sv" hidden>Offentlig sektor</div>
+            <h3>DIGG, SKR, Myndigheter &amp; Regioner</h3>
+            <p data-lang="en">Real-world administrative benchmarks, procurement-ready deployment standards, and pilot adoption.</p>
+            <p data-lang="sv" hidden>Verklighetsnära myndighetstester, upphandlingsklara driftsstandarder och pilotprojekt.</p>
+          </div>
+
+          <div class="eco-card">
+            <div class="role" data-lang="en">Publishers &amp; Data Holders</div>
+            <div class="role" data-lang="sv" hidden>Utgivare &amp; rättighetshavare</div>
+            <h3 data-lang="en">Swedish Media, Presses &amp; Cultural Bodies</h3>
+            <h3 data-lang="sv" hidden>Svenska medier, förlag &amp; kulturaktörer</h3>
+            <p data-lang="en">Fair, opt-in licensing frameworks inspired by Norway’s Mímir and the Netherlands’ GPT-NL.</p>
+            <p data-lang="sv" hidden>Rättvisa, frivilliga licensmodeller inspirerade av Norges Mímir och Nederländernas GPT-NL.</p>
+          </div>
+
+          <div class="eco-card">
+            <div class="role" data-lang="en">Open Labs &amp; Industry</div>
+            <div class="role" data-lang="sv" hidden>Öppna labb &amp; näringsliv</div>
+            <h3 data-lang="en">Renaissance Labs, Swedish Startups &amp; Industry</h3>
+            <h3 data-lang="sv" hidden>Renaissance Labs, svenska startups &amp; industri</h3>
+            <p data-lang="en">Rapid post-training iteration, synthetic data &amp; RL environments, and open-source developer tooling.</p>
+            <p data-lang="sv" hidden>Snabb efterträning, syntetiska data- och RL-miljöer samt öppna utvecklarverktyg.</p>
+          </div>
+        </div>
+
+        <p class="eco-note" data-lang="en">
+          Note: Organizations listed above represent proposed institutional roles for a national Swedish consortium and do not imply formal endorsement of this draft proposal.
+        </p>
+        <p class="eco-note" data-lang="sv" hidden>
+          Obs: Organisationerna ovan beskriver föreslagna roller i ett nationellt svenskt konsortium och innebär inte att dessa aktörer formellt har ställt sig bakom detta utkast.
+        </p>
+      </div>
+    </section>
+
+    <!-- ROADMAP -->
+    <section id="roadmap" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow"><span class="dot"></span><span data-lang="en">05 · 24-Month Roadmap</span><span data-lang="sv" hidden>05 · 24-månaders färdplan</span></span>
+          <h2 data-lang="en">From open charter to living national infrastructure.</h2>
+          <h2 data-lang="sv" hidden>Från öppen stadga till levande nationell infrastruktur.</h2>
+        </div>
+
+        <div class="roadmap">
+          <article class="phase">
+            <div class="phase-top">
+              <span class="phase-badge">PHASE 1</span>
+              <span class="phase-time" data-lang="en">Months 1–6</span>
+              <span class="phase-time" data-lang="sv" hidden>Månad 1–6</span>
+            </div>
+            <h3 data-lang="en">Charter, Data &amp; Evals</h3>
+            <h3 data-lang="sv" hidden>Stadga, data &amp; utvärdering</h3>
+            <ul data-lang="en">
+              <li>Publish consortium charter, open licensing rules, and EU AI Act compliance template.</li>
+              <li>Launch the Swedish Open Evaluation Suite &amp; public leaderboard.</li>
+              <li>Assemble v1 Cleared Swedish Pretraining &amp; Native Post-Training Corpus.</li>
+              <li>Secure initial NAISS / Berzelius &amp; EuroHPC compute allocations.</li>
+            </ul>
+            <ul data-lang="sv" hidden>
+              <li>Publicera konsortiestadga, öppna licensprinciper och mall för EU:s AI-förordning.</li>
+              <li>Lansera den svenska utvärderingssviten och publika topplistan.</li>
+              <li>Sammanställ v1 av den rättssäkrade svenska tränings- och efterträningskorpusen.</li>
+              <li>Säkra initial beräkningskapacitet på NAISS / Berzelius och EuroHPC.</li>
+            </ul>
+          </article>
+
+          <article class="phase">
+            <div class="phase-top">
+              <span class="phase-badge">PHASE 2</span>
+              <span class="phase-time" data-lang="en">Months 6–14</span>
+              <span class="phase-time" data-lang="sv" hidden>Månad 6–14</span>
+            </div>
+            <h3 data-lang="en">First Open Releases &amp; Pilots</h3>
+            <h3 data-lang="sv" hidden>Första öppna släpp &amp; piloter</h3>
+            <ul data-lang="en">
+              <li>Release SFM-v1 compact (3B–9B) and workhorse (24B–70B) open weights on Hugging Face.</li>
+              <li>Ship open Swedish ASR/TTS models and on-premise deployment kits.</li>
+              <li>Run live pilots with 5–10 municipalities, regions, and government agencies.</li>
+              <li>Publish full data cards, training logs, and energy-use accounting.</li>
+            </ul>
+            <ul data-lang="sv" hidden>
+              <li>Släpp SFM-v1 kompakt (3B–9B) och förvaltningsmodell (24B–70B) öppet på Hugging Face.</li>
+              <li>Leverera öppna svenska talmodeller och driftsmallar för lokal körning.</li>
+              <li>Genomför skarpa piloter med 5–10 kommuner, regioner och myndigheter.</li>
+              <li>Publicera fullständiga datakort, träningsloggar och klimatredovisning.</li>
+            </ul>
+          </article>
+
+          <article class="phase">
+            <div class="phase-top">
+              <span class="phase-badge">PHASE 3</span>
+              <span class="phase-time" data-lang="en">Months 14–24</span>
+              <span class="phase-time" data-lang="sv" hidden>Månad 14–24</span>
+            </div>
+            <h3 data-lang="en">Continuous Refresh &amp; Nordic Federation</h3>
+            <h3 data-lang="sv" hidden>Löpande förnyelse &amp; nordisk samverkan</h3>
+            <ul data-lang="en">
+              <li>Establish annual model &amp; benchmark refresh cycles backed by multi-year funding.</li>
+              <li>Expand dedicated coverage for Sámi, Finnish, Meänkieli, Romani, and Yiddish.</li>
+              <li>Federate datasets and evals directly with Denmark’s DFM, Norway, Finland, and OpenEuroLLM.</li>
+            </ul>
+            <ul data-lang="sv" hidden>
+              <li>Etablera årliga uppdateringscykler med flerårig finansiering.</li>
+              <li>Utöka stödet för samiska, finska, meänkieli, romani och jiddisch.</li>
+              <li>Federera dataset och utvärderingar med Danmarks DFM, Norge, Finland och OpenEuroLLM.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- NORDIC & EUROPEAN PEERS -->
+    <section id="nordic" class="section alt">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow"><span class="dot"></span><span data-lang="en">06 · European Context</span><span data-lang="sv" hidden>06 · Europeisk omvärld</span></span>
+          <h2 data-lang="en">How Sweden’s proposal fits into the European wave.</h2>
+          <h2 data-lang="sv" hidden>Hur Sveriges förslag passar in i den europeiska vågen.</h2>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th data-lang="en">Country</th>
+                <th data-lang="sv" hidden>Land</th>
+                <th data-lang="en">Initiative</th>
+                <th data-lang="sv" hidden>Initiativ</th>
+                <th data-lang="en">Lead Institutions</th>
+                <th data-lang="sv" hidden>Ledande aktörer</th>
+                <th data-lang="en">Key Focus</th>
+                <th data-lang="sv" hidden>Huvudfokus</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="highlight">
+                <td>Sweden (Proposed)</td>
+                <td><strong>Swedish Foundation Models (SFM)</strong></td>
+                <td>Proposed national consortium (universities, KB/Språkbanken, NAISS, public &amp; open labs)</td>
+                <td>Open weights, cleared Swedish + minority-language data, public benchmarks, local hosting</td>
+              </tr>
+              <tr>
+                <td>Denmark</td>
+                <td><a href="https://www.foundationmodels.dk/" target="_blank" rel="noopener">Danish Foundation Models (DFM) ↗</a></td>
+                <td>Aarhus Univ., Univ. of Copenhagen, SDU, Alexandra Institute</td>
+                <td>Open Danish LLMs (Munin/Mimir), datasets, green compute in Sønderborg</td>
+              </tr>
+              <tr>
+                <td>Norway</td>
+                <td>NorwAI / NorMistral / Mímir</td>
+                <td>NTNU, Univ. of Oslo, National Library of Norway</td>
+                <td>Bokmål, Nynorsk &amp; Sámi models; national copyright &amp; corpus research</td>
+              </tr>
+              <tr>
+                <td>Finland</td>
+                <td>Poro / Viking</td>
+                <td>TurkuNLP, Silo AI (AMD), CSC (LUMI)</td>
+                <td>Open Nordic &amp; European multilingual models trained on LUMI</td>
+              </tr>
+              <tr>
+                <td>Netherlands</td>
+                <td>GPT-NL</td>
+                <td>TNO, SURF, NFI</td>
+                <td>Copyright-clean, opt-in sovereign Dutch model built from scratch</td>
+              </tr>
+              <tr>
+                <td>Spain</td>
+                <td>ALIA</td>
+                <td>Barcelona Supercomputing Center (MareNostrum 5)</td>
+                <td>Public Apache 2.0 infrastructure for Spanish, Catalan, Basque &amp; Galician</td>
+              </tr>
+              <tr>
+                <td>Switzerland</td>
+                <td>Swiss AI Initiative (Apertus)</td>
+                <td>ETH Zurich, EPFL, CSCS</td>
+                <td>Fully transparent multilingual open foundation models</td>
+              </tr>
+              <tr>
+                <td>Poland</td>
+                <td>PLLuM</td>
+                <td>NASK, CLARIN-PL, Ministry of Digital Affairs</td>
+                <td>Open Polish LLMs for public administration and domestic industry</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOIN / CTA -->
+    <section id="join" class="section">
+      <div class="wrap">
+        <div class="cta-box">
+          <div>
+            <span class="eyebrow"><span data-lang="en">Open Working Group</span><span data-lang="sv" hidden>Öppen arbetsgrupp</span></span>
+            <h2 data-lang="en">Help shape Swedish Foundation Models.</h2>
+            <h2 data-lang="sv" hidden>Var med och forma Swedish Foundation Models.</h2>
+            <p data-lang="en">
+              This page is an open starting point—not a finished institution. If you are a researcher, civil servant, engineer, publisher, or founder who wants Sweden to have its own open foundation model initiative alongside Denmark, Norway, and Europe, reach out to help refine the charter and convene the first working group.
+            </p>
+            <p data-lang="sv" hidden>
+              Den här sidan är en öppen startpunkt — inte en färdig institution. Är du forskare, tjänsteperson, ingenjör, utgivare eller grundare som vill att Sverige ska ha ett eget öppet grundmodellsinitiativ sida vid sida med Danmark, Norge och Europa? Hör av dig för att finslipa förslaget och samla den första arbetsgruppen.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn light" href="mailto:birger@renaissancelabs.eu?subject=Swedish%20Foundation%20Models%20Proposal">
+              <span data-lang="en">Contact Renaissance Labs →</span>
+              <span data-lang="sv" hidden>Kontakta Renaissance Labs →</span>
+            </a>
+            <a class="btn ghost" href="https://data.renaissancelabs.eu/languages/sv/" target="_blank" rel="noopener">
+              <span data-lang="en">Explore Swedish Data Atlas ↗</span>
+              <span data-lang="sv" hidden>Utforska Swedish Data Atlas ↗</span>
+            </a>
+            <a class="btn ghost" href="/">
+              <span data-lang="en">← All European Blueprints</span>
+              <span data-lang="sv" hidden>← Alla europeiska förslag</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <p>
+        <strong>Swedish Foundation Models</strong> — an open proposal drafted by <a href="https://renaissancelabs.eu/" target="_blank" rel="noopener">Renaissance Labs</a>.
+      </p>
+      <div class="foot-links">
+        <a href="/">foundation.renaissancelabs.eu</a>
+        <a href="https://data.renaissancelabs.eu/" target="_blank" rel="noopener">Open Data Atlas</a>
+        <a href="https://labs.renaissancelabs.eu/" target="_blank" rel="noopener">Labs Atlas</a>
+        <a href="https://renaissancelabs.eu/" target="_blank" rel="noopener">Renaissance Labs</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
