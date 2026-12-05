@@ -472,6 +472,12 @@ h3 { font-size: 18px; font-weight: 600; line-height: 1.35; letter-spacing: -0.01
   color: var(--ink-soft);
   line-height: 1.52;
 }
+.lineage-card p a,
+.lineage-who a {
+  color: var(--nordic);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
 .lineage-links {
   margin-top: auto;
   padding-top: 6px;
