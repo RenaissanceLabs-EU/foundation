@@ -405,6 +405,88 @@ h3 { font-size: 18px; font-weight: 600; line-height: 1.35; letter-spacing: -0.01
   text-underline-offset: 3px;
 }
 
+/* Swedish LLM Lineage Timeline */
+.lineage {
+  margin-top: 38px;
+  padding-top: 30px;
+  border-top: 1px solid var(--rule);
+}
+.lineage-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  margin-bottom: 18px;
+}
+.lineage-head h3 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 22px;
+}
+.lineage-head .lineage-kicker {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.lineage-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.lineage-card {
+  background: var(--paper-card);
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.lineage-date {
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--nordic);
+  background: var(--nordic-bg);
+  padding: 2px 9px;
+  border-radius: 999px;
+  align-self: flex-start;
+}
+.lineage-card h4 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.25;
+}
+.lineage-who {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--ink-faint);
+  line-height: 1.35;
+}
+.lineage-card p {
+  font-size: 13.8px;
+  color: var(--ink-soft);
+  line-height: 1.52;
+}
+.lineage-links {
+  margin-top: auto;
+  padding-top: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  font-family: var(--mono);
+  font-size: 11.5px;
+}
+.lineage-links a {
+  color: var(--nordic);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* Pillar cards */
 .pillars {
   display: grid;
@@ -781,7 +863,8 @@ td a {
   .cta-box {
     grid-template-columns: 1fr;
   }
-  .stats-strip {
+  .stats-strip,
+  .lineage-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .eco-grid,
@@ -798,7 +881,8 @@ td a {
     flex-direction: column;
     align-items: flex-start;
   }
-  .stats-strip {
+  .stats-strip,
+  .lineage-grid {
     grid-template-columns: 1fr;
   }
 }
